@@ -96,39 +96,27 @@ I'm a **Computer Science & Engineering student** interested in building practica
 </p>
 
 #  Featured Projects
-
-##  ResQ Bangladesh
-
-**Emergency & Disaster Response Platform**
-
-A full-stack platform designed to support citizens, volunteers, NGOs, and administrators during disasters and emergencies.
-
-**Focus:**
-`Disaster Management` · `GIS` · `Emergency Response` · `Full-Stack Development`
-
+##CareerPulse
+**AI-Powered Job Platform in Bangladesh**
+🔗**Live Demo:** [https://last-hope-bd.vercel.app/])
+---
+## QueueX
+**Operating Systems Learning & Simulation Platform**
+🔗**Live Demo:** [https://last-hope-bd.vercel.app/](https://queuex-gamma.vercel.app/)
+---
+## Last Hope
+**Humanitarian Disaster Coordination**
+🔗**Live Demo:** https://last-hope-bd.vercel.app/
 ---
 
 ##  Kutir Mart
-
 **E-Commerce Web Application**
-
 A responsive e-commerce project focused on modern UI/UX and an intuitive shopping experience.
-
-**Focus:**
-`HTML` · `CSS` · `JavaScript` · `Tailwind CSS` · `UI/UX`
 
 🔗 **Live Demo:** https://kutirmart.netlify.app/
 
 ---
 
-## Zero-Day Attack Detection
-
-**Open-World Learning for Cybersecurity**
-
-A research-oriented project exploring the detection of previously unseen cyber attacks using an open-world learning approach.
-
-**Focus:**
-`Cybersecurity` · `Machine Learning` · `Intrusion Detection` · `Open-World Learning`
 
 ---
 
@@ -195,12 +183,7 @@ My current research interests are focused on the intersection of **Artificial In
 </td>
 <td width="50%">
 
-###  Research
 
-* Literature Review
-* Experiment Design
-* Research Methodology
-* Technical Writing
 
 </td>
 </tr>
