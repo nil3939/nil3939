@@ -144,54 +144,6 @@ My current research interests are focused on the intersection of **Artificial In
 
 ---
 
-#  Currently Learning
-
-<table>
-<tr>
-<td width="50%">
-
-###  Artificial Intelligence
-
-* Machine Learning
-* Deep Learning
-* AI Applications
-* Anomaly Detection
-
-</td>
-<td width="50%">
-
-###  Cybersecurity
-
-* Network Security
-* Intrusion Detection
-* Zero-Day Detection
-* Security Analytics
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-###  Software Engineering
-
-* Full-Stack Development
-* Backend Development
-* System Design
-* Software Architecture
-
-</td>
-<td width="50%">
-
-
-
-</td>
-</tr>
-</table>
-
----
-
-
 
 # Contribution Streak
 
